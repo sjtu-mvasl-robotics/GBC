@@ -1,0 +1,14 @@
+{
+  "source_path": "/cpfs/user/yaoyifei/codespace/gbc/GBC",
+  "common": "/cpfs/user/yaoyifei/codespace/gbc/GBC/.git",
+  "bundle_sha256": "a6070085950b262dac518d35639eb093461177a6f592de543d065fc6b4b71331",
+  "bundle_bytes": 6904168,
+  "parts": [
+    {
+      "name": "repository.bundle.part0000",
+      "bytes": 6904168,
+      "sha256": "a6070085950b262dac518d35639eb093461177a6f592de543d065fc6b4b71331"
+    }
+  ],
+  "note": "Includes all refs and reflog-reachable history. Git LFS payloads and worktree modifications are separate."
+}

@@ -1,0 +1,14 @@
+{
+  "source_path": "/cpfs/user/yaoyifei/codespace/gbc/.codex-worktrees/GBC-controller-runtime-sonic-native-effective-recovery-0807",
+  "source_head": "ca1e5ce0ae490381dbb47c5b4b5ddfd0e028d610",
+  "source_branch": "codex/gbc-runtime-sonic-native-effective-recovery-0807",
+  "snapshot_utc": "2026-11-26T16:32:47Z",
+  "files": 158,
+  "exclusions": [
+    {
+      "path": "dependencies/rsl_rl",
+      "reason": "nested_repository_or_submodule_separate_backup"
+    }
+  ],
+  "note": "Working tree snapshot. Local history, ignored files and original staged state are tracked separately in the device backup inventory."
+}

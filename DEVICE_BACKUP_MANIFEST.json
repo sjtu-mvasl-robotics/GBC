@@ -1,0 +1,14 @@
+{
+  "source_path": "/cpfs/user/yaoyifei/codespace/gbc/.codex-worktrees/GBC-controller-mmgpt-sonic-critic-0806",
+  "source_head": "1f5e2d078f7855dcc071ca50f09f69b3e0d48c0d",
+  "source_branch": "codex/gbc-runtime-mmgpt-sonic-critic-0806",
+  "snapshot_utc": "2026-11-26T16:29:42Z",
+  "files": 158,
+  "exclusions": [
+    {
+      "path": "dependencies/rsl_rl",
+      "reason": "nested_repository_or_submodule_separate_backup"
+    }
+  ],
+  "note": "Working tree snapshot. Local history, ignored files and original staged state are tracked separately in the device backup inventory."
+}

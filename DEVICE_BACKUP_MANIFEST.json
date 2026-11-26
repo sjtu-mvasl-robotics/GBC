@@ -1,0 +1,14 @@
+{
+  "source_path": "/cpfs/user/yaoyifei/codespace/gbc/.codex-worktrees/GBC-controller-runtime-0803",
+  "source_head": "e50805a63b9d049488bc633614be041becf3a536",
+  "source_branch": "codex/gbc-controller-runtime-0803",
+  "snapshot_utc": "2026-11-26T16:32:02Z",
+  "files": 158,
+  "exclusions": [
+    {
+      "path": "dependencies/rsl_rl",
+      "reason": "nested_repository_or_submodule_separate_backup"
+    }
+  ],
+  "note": "Working tree snapshot. Local history, ignored files and original staged state are tracked separately in the device backup inventory."
+}

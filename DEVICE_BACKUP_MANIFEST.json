@@ -1,0 +1,14 @@
+{
+  "source_path": "/cpfs/user/yaoyifei/codespace/gbc/.worktrees/jepa-experiments",
+  "source_head": "f39d5e108b12d87573641974ad0a6cdd2b54f503",
+  "source_branch": "jepa-experiments",
+  "snapshot_utc": "2026-11-26T16:54:52Z",
+  "files": 159,
+  "exclusions": [
+    {
+      "path": "dependencies/rsl_rl",
+      "reason": "nested_repository_or_submodule_separate_backup"
+    }
+  ],
+  "note": "Working tree snapshot. Local history, ignored files and original staged state are tracked separately in the device backup inventory."
+}

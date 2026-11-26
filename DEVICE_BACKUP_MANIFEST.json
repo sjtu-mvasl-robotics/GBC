@@ -1,0 +1,14 @@
+{
+  "source_path": "/cpfs/user/yaoyifei/codespace/gbc/.codex-worktrees/GBC-controller-ttt-memory-validation-0902",
+  "source_head": "dc1d9b46db82950959adebe182f62852b7c45041",
+  "source_branch": "codex/gbc-runtime-ttt-memory-validation-0902",
+  "snapshot_utc": "2026-11-26T16:33:35Z",
+  "files": 177,
+  "exclusions": [
+    {
+      "path": "dependencies/rsl_rl",
+      "reason": "nested_repository_or_submodule_separate_backup"
+    }
+  ],
+  "note": "Working tree snapshot. Local history, ignored files and original staged state are tracked separately in the device backup inventory."
+}

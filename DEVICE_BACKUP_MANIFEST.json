@@ -1,0 +1,14 @@
+{
+  "source_path": "/cpfs/user/yaoyifei/codespace/gbc/.codex-worktrees/GBC-controller-mmgpt-ttt-0821",
+  "source_head": "95153270d7f7f7cce4067ec66f514331a373943d",
+  "source_branch": "codex/gbc-runtime-mmgpt-ttt-0821",
+  "snapshot_utc": "2026-11-26T16:30:28Z",
+  "files": 158,
+  "exclusions": [
+    {
+      "path": "dependencies/rsl_rl",
+      "reason": "nested_repository_or_submodule_separate_backup"
+    }
+  ],
+  "note": "Working tree snapshot. Local history, ignored files and original staged state are tracked separately in the device backup inventory."
+}

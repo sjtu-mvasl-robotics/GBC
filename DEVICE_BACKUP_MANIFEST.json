@@ -1,0 +1,14 @@
+{
+  "source_path": "/cpfs/user/yaoyifei/codespace/gbc/.codex-worktrees/GBC-controller-mmgpt-ablation-0805",
+  "source_head": "abe7b0241933f62c7c0b270571a470c5a0ef1714",
+  "source_branch": "codex/gbc-runtime-mmgpt-ablation-0805",
+  "snapshot_utc": "2026-11-26T16:26:31Z",
+  "files": 158,
+  "exclusions": [
+    {
+      "path": "dependencies/rsl_rl",
+      "reason": "nested_repository_or_submodule_separate_backup"
+    }
+  ],
+  "note": "Working tree snapshot. Local history, ignored files and original staged state are tracked separately in the device backup inventory."
+}
